@@ -1,3 +1,0 @@
-Develop a network virtualization platform based on Open Virtual Network (OVN), providing multi-tenant support with administration through a web interface. The platform will manage virtual networks using Open vSwitch (OVS) or another open-source virtual switch. It integrates with KVM and XCP-NG/Xen Orchestra hypervisors to provide fine-grained control over virtual machines (VMs) and their networks.
-
-The primary goal is to offer dynamic network management for tenants, support advanced features such as Load Balancers as a Service (LBaaS), VPN as a Service (VPNaaS), Virtual Tunnel Endpoints (VTEPs), and Floating IPs with SNAT (Source Network Address Translation).
